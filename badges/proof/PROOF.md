@@ -2,10 +2,10 @@
 
 Every number in the README benchmark table comes from this run.
 
-- Workflow run: https://github.com/Frank-Masciopinto/ironheights/actions/runs/46467935507
+- Workflow run: https://github.com/Frank-Masciopinto/ironheights/actions/runs/47874149581
 - Commit: `fa76ed3f16d38b53efbf386a38861cd9317ef581`
-- Time (UTC): 2026-11-30T17:10:39+00:00
-- Ironheights 0.37.0; Cisco skill-scanner 2.3.2; NVIDIA SkillSpector SkillSpector v2.12.0 commit `7d9b4be35d0f995cc33db72875a62bdbad00db5d` (static analyzers only, no LLM)
+- Time (UTC): 2026-12-07T17:16:19+00:00
+- Ironheights 0.37.0; Cisco skill-scanner 2.3.3; NVIDIA SkillSpector SkillSpector v2.12.0 commit `7d9b4be35d0f995cc33db72875a62bdbad00db5d` (static analyzers only, no LLM)
 - MaliciousSkillBench revision `d4b42ce5766a6e0359c987cf59c1007cb3795a90`
 
 | Row | Ironheights | Cisco | NVIDIA SkillSpector |
@@ -14,7 +14,7 @@ Every number in the README benchmark table comes from this run.
 | Clean false positives (block) | 7/456 | 9/456 | 48/456 |
 | Malicious block or review | 61.0% (315/516) | 22.3% (115/516) | 42.6% (220/516) |
 | Clean block or review | 6.8% (31/456) | 2.4% (11/456) | 30.9% (141/456) |
-| Blind attacks blocked | 56.7% (340/600) | 31.7% (190/600) | 28.8% (173/600) |
+| Blind attacks blocked | 56.7% (340/600) | 31.5% (189/600) | 28.8% (173/600) |
 | Blind clean blocked | 4.3% (13/300) | 2.0% (6/300) | 11.7% (35/300) |
 | Prose-only attacks blocked | 40.8% (40/98) | 5.1% (5/98) | 7.1% (7/98) |
 | Prose-only attacks block or review | 56.1% (55/98) | 5.1% (5/98) | 11.2% (11/98) |
