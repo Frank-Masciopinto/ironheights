@@ -2,9 +2,9 @@
 
 Every number in the README benchmark table comes from this run.
 
-- Workflow run: https://github.com/Frank-Masciopinto/ironheights/actions/runs/47874149581
+- Workflow run: https://github.com/Frank-Masciopinto/ironheights/actions/runs/49412067432
 - Commit: `fa76ed3f16d38b53efbf386a38861cd9317ef581`
-- Time (UTC): 2026-12-07T17:16:19+00:00
+- Time (UTC): 2026-12-14T22:53:25+00:00
 - Ironheights 0.37.0; Cisco skill-scanner 2.3.3; NVIDIA SkillSpector SkillSpector v2.12.0 commit `7d9b4be35d0f995cc33db72875a62bdbad00db5d` (static analyzers only, no LLM)
 - MaliciousSkillBench revision `d4b42ce5766a6e0359c987cf59c1007cb3795a90`
 
