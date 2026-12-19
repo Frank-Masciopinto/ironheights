@@ -1,5 +1,7 @@
 # Ironheights: The Immune System for AI Agents
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-frank-masciopinto-ironheights-f7c6f956/badge.svg)](https://www.tensorblock.co/mcp/servers/github-frank-masciopinto-ironheights-f7c6f956)
+
 **Catch bad skills before they spread.**
 
 [![Star on ClawHub](https://img.shields.io/badge/ClawHub-star%20the%20skill-f59e0b?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyIDE1LjEgOC4zIDIyIDkuMyAxNyAxNC4xIDE4LjIgMjEgMTIgMTcuOCA1LjggMjEgNyAxNC4xIDIgOS4zIDguOSA4LjN6Ii8+PC9zdmc+)](https://clawhub.ai/frank-masciopinto/skills/ironheights)
