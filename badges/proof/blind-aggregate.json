@@ -7,7 +7,7 @@
   "sha256": "e34a01a60fd261cfc89865175fb44ac25bf9609749eb748c8a07b8f5f338e564"
  },
  "cisco": {
-  "version": "2.3.3",
+  "version": "2.3.4",
   "detect": "31.5% (189/600)",
   "fp": "2.0% (6/300)",
   "sha256": "941c9581e8823ab040c76d98954fe62349ec0d841e02acae5a26bb13cffd3875"

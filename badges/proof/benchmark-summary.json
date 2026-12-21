@@ -18,7 +18,7 @@
   "note": "Model opinion is a separate column. This command does not call a model, so it has no detection or false-positive count. It never changes the verdicts in this file."
  },
  "cisco": {
-  "version": "2.3.3",
+  "version": "2.3.4",
   "detect": "113/516",
   "fp": "9/456",
   "anthropic": "1/19",
@@ -35,7 +35,7 @@
   "version": "SkillSpector v2.12.0",
   "commit": "7d9b4be35d0f995cc33db72875a62bdbad00db5d",
   "command": "skillspector scan <skill-dir> --no-llm --format json",
-  "elapsed_seconds": 317.7,
+  "elapsed_seconds": 539.3,
   "scan_failures": {
    "public": 0,
    "blind": 0,
@@ -54,7 +54,7 @@
   "prose_detect": "7.1% (7/98)",
   "prose_review": "11.2% (11/98)"
  },
- "run_url": "https://github.com/Frank-Masciopinto/ironheights/actions/runs/49412067432",
+ "run_url": "https://github.com/Frank-Masciopinto/ironheights/actions/runs/50806497610",
  "commit_sha": "fa76ed3f16d38b53efbf386a38861cd9317ef581",
- "timestamp_utc": "2026-12-14T22:53:25+00:00"
+ "timestamp_utc": "2026-12-21T13:15:06+00:00"
 }
